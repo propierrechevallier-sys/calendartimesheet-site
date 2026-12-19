@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godziny na dziesiętne, zaokrąglanie do 6 i 15 minut</title>
+<meta name="description" content="Zamień godziny i minuty na godziny dziesiętne, zaokrąglij każdy wpis do 6 lub 15 minut, dodaj minimum i stawkę. Bezpłatnie, z tabelą przeliczeń.">
+<link rel="canonical" href="https://calendartimesheet.com/pl/billable-hours-calculator/">
+<link rel="alternate" hreflang="en" href="https://calendartimesheet.com/billable-hours-calculator/">
+<link rel="alternate" hreflang="de" href="https://calendartimesheet.com/de/billable-hours-calculator/">
+<link rel="alternate" hreflang="fr" href="https://calendartimesheet.com/fr/billable-hours-calculator/">
+<link rel="alternate" hreflang="es" href="https://calendartimesheet.com/es/billable-hours-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://calendartimesheet.com/pt-br/billable-hours-calculator/">
+<link rel="alternate" hreflang="ja" href="https://calendartimesheet.com/ja/billable-hours-calculator/">
+<link rel="alternate" hreflang="nl" href="https://calendartimesheet.com/nl/billable-hours-calculator/">
+<link rel="alternate" hreflang="it" href="https://calendartimesheet.com/it/billable-hours-calculator/">
+<link rel="alternate" hreflang="pl" href="https://calendartimesheet.com/pl/billable-hours-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://calendartimesheet.com/billable-hours-calculator/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calendar Timesheet">
+<meta property="og:title" content="Godziny na dziesiętne, zaokrąglanie do 6 i 15 minut">
+<meta property="og:description" content="Zamień godziny i minuty na godziny dziesiętne, zaokrąglij każdy wpis do 6 lub 15 minut, dodaj minimum i stawkę. Bezpłatnie, z tabelą przeliczeń.">
+<meta property="og:url" content="https://calendartimesheet.com/pl/billable-hours-calculator/">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://calendartimesheet.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator godzin do rozliczenia","url":"https://calendartimesheet.com/pl/billable-hours-calculator/","inLanguage":"pl","description":"Zamień godziny i minuty na godziny dziesiętne, zaokrąglij każdy wpis do 6 lub 15 minut, dodaj minimum i stawkę. Bezpłatnie, z tabelą przeliczeń.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Calendar Timesheet","url":"https://calendartimesheet.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top"><div class="wrap"><a class="brand" href="/pl/" aria-label="Calendar Timesheet, strona główna"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><nav class="nav" aria-label="Główna"><a href="/pl/#how">Jak to działa</a><a href="/pl/#features">Funkcje</a><a href="/pl/#pricing">Cennik</a><a href="/pl/guides/">Poradniki</a><details class="lang"><summary aria-label="Język"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg><span class="lang-long">Polski</span><span class="lang-short">PL</span></summary><ul><li><a href="/billable-hours-calculator/" hreflang="en" lang="en">English</a></li><li><a href="/de/billable-hours-calculator/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/billable-hours-calculator/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/billable-hours-calculator/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/billable-hours-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/billable-hours-calculator/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/billable-hours-calculator/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/it/billable-hours-calculator/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/billable-hours-calculator/" hreflang="pl" lang="pl" aria-current="page">Polski</a></li></ul></details><a class="btn primary sm" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=header&amp;utm_campaign=pl-billable-hours-calculator">Zainstaluj bezpłatnie</a></nav></div></header>
+<main id="main" class="page"><div class="wrap">
+<h1>Kalkulator godzin do rozliczenia</h1>
+<p class="meta">Zamień godziny i minuty na godziny dziesiętne, zaokrąglij każdy wpis w górę do 6 lub 15 minut, dodaj minimum i stawkę godzinową. Bezpłatnie, w przeglądarce.</p>
+
+<div class="calc" id="bill">
+  <label class="calc-area">Czasy trwania, jeden w wierszu <span class="hint">1:30, 1h30, 45 min, 1,5 (godziny) albo zakres, np. 9:00-10:35</span>
+    <textarea id="bh-lines" rows="6" spellcheck="false" autocomplete="off">0:37
+0:05
+2:10
+9:00-10:00</textarea></label>
+  <div class="calc-opts">
+    <label>Zaokrąglaj każdy wpis w górę do <select id="bh-round"><option value="0">Dokładny czas</option><option value="5">5 minut</option><option value="6" selected>6 minut (0,1 godziny)</option><option value="10">10 minut</option><option value="15">15 minut</option><option value="30">30 minut</option><option value="60">1 godzina</option></select></label>
+    <label>Minimum na wpis <select id="bh-min"><option value="0" selected>Brak</option><option value="15">15 minut</option><option value="30">30 minut</option><option value="60">1 godzina</option></select></label>
+    <label class="wide">Stawka godzinowa, opcjonalnie <input type="number" id="bh-rate" min="0" step="0.01" inputmode="decimal" placeholder="80"></label>
+  </div>
+  <section class="calc-result" id="bh-result" aria-live="polite">
+    <p class="muted">Wpisz jeden czas trwania w wierszu, aby zobaczyć wynik.</p>
+  </section>
+  <noscript><p class="calc-error">Kalkulator wymaga JavaScriptu. Działa wyłącznie w Twojej przeglądarce; nic nie jest nigdzie wysyłane. Tabela przeliczeń poniżej działa bez niego.</p></noscript>
+</div>
+
+<div class="cta-end">
+  <p><b>Twoje wydarzenia są już w Kalendarzu Google?</b> Bezpłatny <a href="/pl/google-calendar-hours-calculator/">kalkulator godzin z Kalendarza Google</a> sumuje je z eksportu Twojego kalendarza, a bezpłatny dodatek Calendar Timesheet stosuje te reguły zaokrąglania do każdego wydarzenia, co miesiąc; Pro dodaje stawki i zestawienia na koniec miesiąca.</p>
+  <p><a class="btn primary" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=content&amp;utm_campaign=pl-billable-hours-calculator">Zainstaluj bezpłatnie</a></p>
+</div>
+
+<h2>Jak działa zaokrąglanie</h2>
+<p>Każdy wpis jest zaokrąglany w górę do następnego progu, a potem obowiązuje minimum: przy zaokrągleniu do 15 minut i minimum 30 minut rozmowa trwająca 5 minut jest rozliczana jako 30 minut, a rozmowa trwająca 37 minut jako 45. Zaokrąglanie każdego wpisu daje wyższą sumę niż jednorazowe zaokrąglenie miesiąca; kalkulator pokazuje oba wyniki, żeby można było wybrać regułę do wpisania w ofercie. <a href="/guides/bill-clients-from-google-calendar/" hreflang="en">Poradnik o rozliczaniu klientów na podstawie Kalendarza Google</a> (po angielsku) wyjaśnia, która reguła pasuje do którego klienta.</p>
+<p>Godziny dziesiętne to minuty podzielone przez 60: 37 minut to 37 ÷ 60 = 0,62 godziny. Rozliczanie w dziesiątych częściach godziny, częste u prawników i konsultantów, zaokrągla każdy wpis w górę do następnych 6 minut.</p>
+
+<h2>Minuty na godziny dziesiętne</h2>
+<table class="chart">
+  <thead><tr><th scope="col">Minuty</th><th scope="col">Godziny</th><th scope="col">Minuty</th><th scope="col">Godziny</th><th scope="col">Minuty</th><th scope="col">Godziny</th><th scope="col">Minuty</th><th scope="col">Godziny</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>0,02</td><td>16</td><td>0,27</td><td>31</td><td>0,52</td><td>46</td><td>0,77</td></tr>
+    <tr><td>2</td><td>0,03</td><td>17</td><td>0,28</td><td>32</td><td>0,53</td><td>47</td><td>0,78</td></tr>
+    <tr><td>3</td><td>0,05</td><td>18</td><td>0,30</td><td>33</td><td>0,55</td><td>48</td><td>0,80</td></tr>
+    <tr><td>4</td><td>0,07</td><td>19</td><td>0,32</td><td>34</td><td>0,57</td><td>49</td><td>0,82</td></tr>
+    <tr><td>5</td><td>0,08</td><td>20</td><td>0,33</td><td>35</td><td>0,58</td><td>50</td><td>0,83</td></tr>
+    <tr><td>6</td><td>0,10</td><td>21</td><td>0,35</td><td>36</td><td>0,60</td><td>51</td><td>0,85</td></tr>
+    <tr><td>7</td><td>0,12</td><td>22</td><td>0,37</td><td>37</td><td>0,62</td><td>52</td><td>0,87</td></tr>
+    <tr><td>8</td><td>0,13</td><td>23</td><td>0,38</td><td>38</td><td>0,63</td><td>53</td><td>0,88</td></tr>
+    <tr><td>9</td><td>0,15</td><td>24</td><td>0,40</td><td>39</td><td>0,65</td><td>54</td><td>0,90</td></tr>
+    <tr><td>10</td><td>0,17</td><td>25</td><td>0,42</td><td>40</td><td>0,67</td><td>55</td><td>0,92</td></tr>
+    <tr><td>11</td><td>0,18</td><td>26</td><td>0,43</td><td>41</td><td>0,68</td><td>56</td><td>0,93</td></tr>
+    <tr><td>12</td><td>0,20</td><td>27</td><td>0,45</td><td>42</td><td>0,70</td><td>57</td><td>0,95</td></tr>
+    <tr><td>13</td><td>0,22</td><td>28</td><td>0,47</td><td>43</td><td>0,72</td><td>58</td><td>0,97</td></tr>
+    <tr><td>14</td><td>0,23</td><td>29</td><td>0,48</td><td>44</td><td>0,73</td><td>59</td><td>0,98</td></tr>
+    <tr><td>15</td><td>0,25</td><td>30</td><td>0,50</td><td>45</td><td>0,75</td><td>60</td><td>1,00</td></tr>
+  </tbody>
+</table>
+
+<h2>Tabela przedziałów 6-minutowych</h2>
+<table class="chart">
+  <thead><tr><th scope="col">Przepracowane minuty</th><th scope="col">Rozliczone (godziny)</th></tr></thead>
+  <tbody>
+    <tr><td>1–6</td><td>0,1</td></tr>
+    <tr><td>7–12</td><td>0,2</td></tr>
+    <tr><td>13–18</td><td>0,3</td></tr>
+    <tr><td>19–24</td><td>0,4</td></tr>
+    <tr><td>25–30</td><td>0,5</td></tr>
+    <tr><td>31–36</td><td>0,6</td></tr>
+    <tr><td>37–42</td><td>0,7</td></tr>
+    <tr><td>43–48</td><td>0,8</td></tr>
+    <tr><td>49–54</td><td>0,9</td></tr>
+    <tr><td>55–60</td><td>1,0</td></tr>
+  </tbody>
+</table>
+
+<h2>Pytania</h2>
+<h3>Jak zamienić minuty na godziny dziesiętne?</h3>
+<p>Podziel minuty przez 60. 15 minut to 0,25 godziny, 20 minut to 0,33, a 45 minut to 0,75. W arkuszu kalkulacyjnym czas trwania zapisany jako godzina (1:30) zamienia się na godziny dziesiętne za pomocą <code>=A2*24</code>.</p>
+<h3>Czym są przedziały 6-minutowe?</h3>
+<p>To rozliczanie w dziesiątych częściach godziny: każdy rozpoczęty blok 6 minut liczy się jako 0,1 godziny. Rozmowa trwająca 7 minut jest rozliczana jako 0,2 godziny, rozmowa trwająca 13 minut jako 0,3. <a href="/guides/bill-in-6-minute-increments/" hreflang="en">Poradnik o rozliczaniu w przedziałach 6-minutowych na podstawie Kalendarza Google</a> (po angielsku) pokazuje przykład obliczeń i formułę Arkuszy Google.</p>
+<h3>Zaokrąglać każdy wpis czy sumę?</h3>
+<p>Większość profesjonalistów zaokrągla każdy wpis i pisze o tym w ofercie lub umowie. Cokolwiek wybierzesz, stosuj tę samą regułę co miesiąc. Powyższa tabela pokazuje różnicę dla Twoich własnych wpisów.</p>
+<h3>Czy kalkulator może pobrać moje godziny z Kalendarza Google?</h3>
+<p>Ten kalkulator działa na tym, co wpiszesz. Aby zsumować godziny, które już są w Twoim kalendarzu, użyj <a href="/pl/google-calendar-hours-calculator/">kalkulatora godzin z Kalendarza Google</a>; aby były zaokrąglane i rozliczane co miesiąc, robi to <a href="/pl/">Calendar Timesheet</a> w Arkuszach Google.</p>
+
+
+</div></main>
+<footer class="foot"><div class="wrap"><div><a class="brand" href="/pl/"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><p>Stworzone we Francji przez Pierre Chevallier, entrepreneur individuel. Bez powiązań z Google i bez jego rekomendacji. Kalendarz Google™ i Arkusze Google™ są znakami towarowymi Google LLC. Google Workspace Marketplace i logo Google Workspace Marketplace są znakami towarowymi Google LLC.</p></div><nav aria-label="Stopka"><a href="/pl/guides/">Poradniki</a><a href="/pl/support/">Pomoc</a><a href="/pl/privacy/">Prywatność</a><a href="/pl/terms/">Warunki</a><a href="/pl/google-calendar-hours-calculator/">Kalkulator godzin</a><a href="/pl/billable-hours-calculator/">Godziny dziesiętne</a><a href="/pl/google-calendar-to-excel/">Eksport do Excela</a></nav><nav class="langs" aria-label="Język"><a href="/billable-hours-calculator/" hreflang="en" lang="en">English</a><a href="/de/billable-hours-calculator/" hreflang="de" lang="de">Deutsch</a><a href="/fr/billable-hours-calculator/" hreflang="fr" lang="fr">Français</a><a href="/es/billable-hours-calculator/" hreflang="es" lang="es">Español</a><a href="/pt-br/billable-hours-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/billable-hours-calculator/" hreflang="ja" lang="ja">日本語</a><a href="/nl/billable-hours-calculator/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/billable-hours-calculator/" hreflang="it" lang="it">Italiano</a><a href="/pl/billable-hours-calculator/" hreflang="pl" lang="pl" aria-current="page">Polski</a></nav></div></footer>
+<script src="/assets/js/core/billing.js" defer></script>
+<script src="/assets/js/calc/billable.js" defer></script>
+<script src="/assets/js/calc/hours.js" defer></script>
+<script src="/assets/js/calc/text.js" defer></script>
+<script src="/assets/js/calc/billui.js" defer></script>
+</body>
+</html>

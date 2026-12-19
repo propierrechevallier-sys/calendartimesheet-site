@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar Timesheet: foglio ore da Google Calendar</title>
+<meta name="description" content="Fattura ogni ora già nel tuo Google Calendar. Componente aggiuntivo di Fogli Google: gli appuntamenti diventano ore, importi e riepiloghi per cliente.">
+<link rel="canonical" href="https://calendartimesheet.com/it/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:title" content="Calendar Timesheet: fattura ogni ora già presente nel tuo calendario">
+<meta property="og:description" content="Gli eventi del tuo Google Calendar diventano ore, importi e riepiloghi mensili per cliente, nel tuo foglio di lavoro di Fogli Google.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calendar Timesheet">
+<meta property="og:url" content="https://calendartimesheet.com/it/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://calendartimesheet.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Calendar Timesheet","applicationCategory":"BusinessApplication","operatingSystem":"Web (Google Sheets)","inLanguage":"it",
+"description":"Componente aggiuntivo di Fogli Google che trasforma gli eventi di Google Calendar in ore fatturabili e in riepiloghi mensili per cliente.","url":"https://calendartimesheet.com/it/",
+"offers":[{"@type":"Offer","name":"Gratuito","price":"0","priceCurrency":"USD","url":"https://calendartimesheet.com/it/get-the-sheet/"},{"@type":"Offer","name":"Mensile","price":"6.90","priceCurrency":"USD","url":"https://pierrechevallier.gumroad.com/l/calendar-timesheet-pro?recurrence=monthly"},
+{"@type":"Offer","name":"Annuale","price":"49","priceCurrency":"USD","url":"https://pierrechevallier.gumroad.com/l/calendar-timesheet-pro?recurrence=yearly"},{"@type":"Offer","name":"A vita (accesso anticipato)","price":"79","priceCurrency":"USD","url":"https://pierrechevallier.gumroad.com/l/calendar-timesheet-lifetime"}]}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Calendar Timesheet","url":"https://calendartimesheet.com/","logo":"https://calendartimesheet.com/assets/apple-touch-icon.png","email":"support@calendartimesheet.com","founder":{"@type":"Person","name":"Pierre Chevallier"},"sameAs":["https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Dove vanno i miei dati?","acceptedAnswer":{"@type":"Answer","text":"Nel tuo foglio di lavoro di Fogli Google, nel tuo Account Google. L’unica cosa che ne esce è la tua chiave di licenza, inviata a Gumroad per verificarla. Nessuna analisi statistica, nessun tracciamento. I dettagli sono nell’informativa sulla privacy."}},{"@type":"Question","name":"Calendar Timesheet modifica il mio calendario?","acceptedAnswer":{"@type":"Answer","text":"No. Si limita a leggerlo."}},{"@type":"Question","name":"Cosa succede alla fine della prova?","acceptedAnswer":{"@type":"Answer","text":"Non viene eliminato nulla. I tuoi riepiloghi restano nel foglio, l’esportazione continua a funzionare e mantieni 1 cliente con la sua tariffa, aggiornato quando fai clic. Pilota automatico, riepiloghi di fine mese e gli altri clienti richiedono una licenza."}},{"@type":"Question","name":"Google lo ha esaminato?","acceptedAnswer":{"@type":"Answer","text":"Sì. A ottobre 2026 Google ha verificato l’accesso di Calendar Timesheet al tuo calendario e lo ha pubblicato su Google Workspace Marketplace. Lo installi da lì in un minuto e si aggiorna da solo. La pagina di installazione mostra ogni passaggio."}},{"@type":"Question","name":"Posso annullare?","acceptedAnswer":{"@type":"Answer","text":"Sì, in qualsiasi momento dalla tua ricevuta Gumroad. Pro continua a funzionare fino alla fine del periodo pagato. Vedi come gestire il tuo abbonamento."}},{"@type":"Question","name":"Calendar Timesheet funziona con gli account Google Workspace?","acceptedAnswer":{"@type":"Answer","text":"Sì, con gli account Google personali e con gli account Google Workspace, purché la tua organizzazione consenta componenti aggiuntivi e script."}}]}</script>
+<link rel="alternate" hreflang="en" href="https://calendartimesheet.com/">
+<link rel="alternate" hreflang="de" href="https://calendartimesheet.com/de/">
+<link rel="alternate" hreflang="fr" href="https://calendartimesheet.com/fr/">
+<link rel="alternate" hreflang="es" href="https://calendartimesheet.com/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://calendartimesheet.com/pt-br/">
+<link rel="alternate" hreflang="ja" href="https://calendartimesheet.com/ja/">
+<link rel="alternate" hreflang="nl" href="https://calendartimesheet.com/nl/">
+<link rel="alternate" hreflang="it" href="https://calendartimesheet.com/it/">
+<link rel="alternate" hreflang="pl" href="https://calendartimesheet.com/pl/">
+<link rel="alternate" hreflang="x-default" href="https://calendartimesheet.com/">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/it/" aria-label="Calendar Timesheet, home"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a>
+  <nav class="nav" aria-label="Principale"><a href="/it/#how">Come funziona</a><a href="/it/#features">Funzionalità</a><a href="/it/#pricing">Prezzi</a><a href="/it/guides/">Guide</a><details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg><span class="lang-long">Italiano</span><span class="lang-short">IT</span></summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/it/" hreflang="it" lang="it" aria-current="page">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li></ul></details><a class="btn primary sm" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=header&amp;utm_campaign=it-home">Installa gratis</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <span class="badge"><b>Componente aggiuntivo di Fogli Google</b>Per freelance e consulenti che fatturano a ore</span>
+    <h1>Fattura ogni ora che è già nel tuo calendario.</h1>
+    <p class="lede">Calendar Timesheet trasforma gli appuntamenti del tuo Google Calendar in ore e importi per cliente, nel tuo foglio di lavoro di Fogli Google. Si aggiorna ogni ora e, il 1° del mese, ogni cliente ha un riepilogo pronto da fatturare.</p>
+    <div class="cta"><a class="gwm" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?pann=b&amp;utm_source=calendartimesheet.com&amp;utm_medium=badge&amp;utm_campaign=it-home" target="_blank" rel="noopener" aria-label="Disponibile su Google Workspace Marketplace"><img alt="Disponibile su Google Workspace Marketplace" src="https://workspace.google.com/static/img/marketplace/it/gwmBadge.svg?" width="416" height="68"></a><a class="btn quiet" href="#how">Scopri come funziona</a></div>
+    <p class="fine">Nessun timer da avviare. Nessun account da creare. I tuoi dati restano nel tuo Account Google.</p>
+  </div>
+  <div class="stage" aria-label="Esempio: un riepilogo cliente in Fogli Google, con il pannello Calendar Timesheet aperto">
+    <div class="window">
+      <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span class="url">Esempio</span></div>
+      <div class="app">
+        <div class="sheet">
+          <div class="sheetbar" aria-hidden="true"><b>Foglio ore 2026</b><span>File</span><span>Modifica</span><span>Visualizza</span><span>Estensioni</span></div>
+          <div class="doc num">
+            <div class="dh">
+              <div><div class="cl"><i></i>Roux Legal</div><div class="sub">Riepilogo di ottobre 2026</div></div>
+              <div><div class="amt">1.740,00&nbsp;$</div><div class="sub" style="text-align:right">21 h 45 a 80&nbsp;$ all’ora <span class="chip">Pronto da fatturare</span></div></div>
+            </div>
+            <table>
+              <thead><tr><th scope="col">Data</th><th scope="col" class="l">Evento</th><th scope="col">Inizio</th><th scope="col">Fine</th><th scope="col">Durata</th><th scope="col">Durata fatturata</th><th scope="col">Importo</th></tr></thead>
+              <tbody>
+                <tr><td>lun 5 ott</td><td class="l">Revisione del contratto</td><td>9:00</td><td>11:00</td><td>2:00</td><td>2:00</td><td>160,00&nbsp;$</td></tr>
+                <tr><td>mar 6 ott</td><td class="l">Chiamata con Julia</td><td>15:00</td><td>15:35</td><td>0:35</td><td>0:45</td><td>60,00&nbsp;$</td></tr>
+                <tr><td>gio 8 ott</td><td class="l">Due diligence</td><td>9:00</td><td>11:30</td><td>2:30</td><td>2:30</td><td>200,00&nbsp;$</td></tr>
+                <tr><td>lun 12 ott</td><td class="l">Preparazione del consiglio</td><td>14:00</td><td>18:00</td><td>4:00</td><td>4:00</td><td>320,00&nbsp;$</td></tr>
+                <tr><td>mer 14 ott</td><td class="l">Revisione del contratto</td><td>10:00</td><td>12:15</td><td>2:15</td><td>2:15</td><td>180,00&nbsp;$</td></tr>
+                <tr><td>mer 21 ott</td><td class="l">Riunione di negoziazione</td><td>14:00</td><td>17:00</td><td>3:00</td><td>3:00</td><td>240,00&nbsp;$</td></tr>
+                <tr><td>lun 26 ott</td><td class="l">Documenti di chiusura</td><td>9:00</td><td>13:00</td><td>4:00</td><td>4:00</td><td>320,00&nbsp;$</td></tr>
+                <tr class="more"><td colspan="7">e altri 5 eventi</td></tr>
+                <tr class="tot"><td>Totale</td><td class="l">12 eventi</td><td></td><td></td><td>21:32</td><td>21:45</td><td>1.740,00&nbsp;$</td></tr>
+              </tbody>
+            </table>
+            <p class="foot-note">Ogni evento è arrotondato per eccesso a 15 minuti. Preparato da Google Calendar con Calendar Timesheet.</p>
+          </div>
+          <div class="tabs" aria-hidden="true"><span>Mese in corso</span><span>Dashboard</span><span>Da smistare</span><span class="on">ott 2026: Roux Legal</span><span>ott 2026: Martin Studio</span><span>Incassi</span></div>
+        </div>
+        <div class="panel num" aria-hidden="true">
+          <div class="phead">Calendar Timesheet <span class="x">✕</span></div>
+          <div class="pbody">
+            <div class="prow"><span class="logo"><span><i></i><i></i><i></i></span></span><span class="pill">Pro</span></div>
+            <div class="prow"><span>Novembre finora</span><span>Aggiornato 09:00</span></div>
+            <div><div class="big">787,50&nbsp;$</div><div class="muted">su 4.017,50&nbsp;$ previsti</div></div>
+            <div class="ribbon"><i style="width:14%;background:var(--c1)"></i><i style="width:16%;background:var(--c2)"></i><i style="width:9%;background:var(--c3)"></i></div>
+            <div class="legend"><i style="background:var(--c1)"></i><span>Roux Legal</span><span class="m">3 h 30</span><b>280&nbsp;$</b><i style="background:var(--c2)"></i><span>Martin Studio</span><span class="m">4 h</span><b>320&nbsp;$</b><i style="background:var(--c3)"></i><span>Lumen Training</span><span class="m">2 h 30</span><b>187,50&nbsp;$</b></div>
+            <div class="todo"><span class="n">2</span><div><b>2 eventi da smistare</b><div class="muted">Non ancora assegnati a un cliente</div></div></div>
+            <div class="navl"><span>Clienti e regole</span><span>Pilota automatico</span><span>Esporta un periodo</span><span>Piano e licenza</span><span>Aggiorna ora</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap problem">
+    <h2>Com’è la fine del mese senza Calendar Timesheet</h2>
+    <div><p>Apri il calendario, torni indietro di quattro settimane e conti gli appuntamenti di ogni cliente. Copi date e durate in un foglio di calcolo, le arrotondi e le moltiplichi per la tariffa.</p>
+      <p>Ci vuole una serata, e non sei mai sicuro di non aver dimenticato una chiamata finita fuori orario. <b>Le ore erano già nel tuo calendario: le avevi scritte una prima volta, pianificando l’appuntamento.</b></p></div>
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="wrap">
+    <h2>Si configura una volta sola, in circa tre minuti</h2>
+    <p class="intro">La configurazione legge gli ultimi 30 giorni del tuo calendario e ti chiede solo ciò che non può indovinare.</p>
+    <ol class="steps">
+      <li class="step"><h3>Seleziona i tuoi calendari</h3><p>Lavoro, personale o un calendario condiviso del team: scegli quelli che contengono tempo fatturabile.</p>
+        <div class="mini cal" aria-hidden="true"><label><span class="box">✓</span>Lavoro</label><label><span class="box">✓</span>Clienti (condiviso)</label><label><span class="box off"></span>Personale</label></div></li>
+      <li class="step"><h3>Dai un nome ai tuoi clienti</h3><p>Individua i colori e i domini e-mail degli invitati che già usi e ti chiede chi è ciascuno.</p>
+        <div class="mini assign num" aria-hidden="true"><i style="background:var(--c1)"></i><span>Eventi blu</span><b>Roux Legal, 80&nbsp;$/h</b><i style="background:var(--c2)"></i><span>Eventi verdi</span><b>Martin Studio, 80&nbsp;$/h</b><i style="background:var(--c3)"></i><span>@lumen-training.com</span><b>Lumen, 75&nbsp;$/h</b></div></li>
+      <li class="step"><h3>Attiva il pilota automatico</h3><p>Il foglio si aggiorna ogni ora. Il 1° del mese chiude il mese scorso e ti invia i totali per e-mail.</p>
+        <div class="mini" aria-hidden="true"><div class="switch"><span>Aggiorna ogni ora</span><span class="tog"></span></div><div class="switch" style="margin-top:8px"><span>Chiudi ogni mese, il 1° alle 8:00</span><span class="tog"></span></div></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2>Tutto ciò che serve per fatturare, dentro Fogli Google</h2>
+    <p class="intro">Normali fogli nel tuo foglio di lavoro. Filtrali, condividili, stampali in PDF come qualsiasi altro foglio.</p>
+    <div class="bento">
+      <div class="tile t-a"><h3>Un riepilogo per cliente, ogni mese</h3><p>Ogni appuntamento con la sua data, i suoi orari, la durata fatturata e l’importo. Bloccato alla chiusura del mese: ciò che hai fatturato non cambia più.</p>
+        <div class="vis trio num" aria-hidden="true"><div class="todo"><span class="muted">Roux Legal</span><b style="font-size:22px">1.740,00&nbsp;$</b><span class="muted">21 h 45</span></div><div class="todo"><span class="muted">Martin Studio</span><b style="font-size:22px">1.520,00&nbsp;$</b><span class="muted">19 h 00</span></div><div class="todo"><span class="muted">Lumen Training</span><b style="font-size:22px">1.012,50&nbsp;$</b><span class="muted">13 h 30</span></div></div></div>
+      <div class="tile t-b"><h3>Dashboard</h3><p>Svolto, in programma e previsto a fine mese.</p>
+        <div class="vis bars" aria-hidden="true"><div><span style="height:55%"></span></div><div><span style="height:72%"></span></div><div><span style="height:64%"></span></div><div><span style="height:88%;opacity:.45"></span></div></div></div>
+      <div class="tile t-c"><h3>Eventi da smistare</h3><p>Tutto ciò che nessuna regola ha riconosciuto aspetta qui. Un clic lo fattura e può ricordare la scelta.</p>
+        <div class="vis todo" aria-hidden="true"><span class="n">!</span><div><b>Riunione di avvio</b><div class="muted">anna@newclient.com</div></div></div></div>
+      <div class="tile t-d"><h3>Le tue regole di fatturazione</h3><p>Per cliente e per progetto.</p>
+        <div class="vis rules" aria-hidden="true"><span>80&nbsp;$ all’ora</span><span>Arrotondamento per eccesso a 15 min</span><span>Minimo 30 min</span><span>20 h prepagate al mese</span><span>EUR, USD, GBP</span></div></div>
+      <div class="tile t-e"><h3>Riservato per progettazione</h3><p>Nessun server e nessun tracciamento. Legge il tuo calendario, scrive nel tuo foglio e non modifica mai il tuo calendario.</p>
+        <div class="vis" aria-hidden="true"><div class="lock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>I dettagli che rendono giuste le ore</h2>
+    <p class="intro">Contare le ore da un calendario sembra semplice, finché un appuntamento non attraversa la mezzanotte o non compare in due calendari.</p>
+    <div class="details">
+      <div><h3>Solo le ore del mese</h3><p>Un appuntamento a cavallo della mezzanotte o della fine del mese viene diviso al confine.</p></div>
+      <div><h3>Contato una sola volta</h3><p>Lo stesso appuntamento presente in due dei tuoi calendari viene contato una volta sola.</p></div>
+      <div><h3>Appuntamenti rifiutati esclusi</h3><p>Gli inviti che hai rifiutato e gli eventi di un giorno intero vengono saltati; anche il tempo contrassegnato come disponibile può esserlo.</p></div>
+      <div><h3>Arrotondamenti e minimi</h3><p>Tempo esatto oppure arrotondato per eccesso a 5, 6, 10, 15, 30 o 60 minuti, con un minimo facoltativo per appuntamento.</p></div>
+      <div><h3>Ore prepagate</h3><p>Pacchetti di ore mensili o una tantum, con un’e-mail all’80&nbsp;% e al 100&nbsp;%.</p></div>
+      <div><h3>Note che restano</h3><p>Le righe e le note che aggiungi a mano sopravvivono a ogni aggiornamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2>Prezzi semplici</h2>
+    <p class="intro">Prova tutto gratis fino al tuo primo riepilogo di fine mese, almeno 14 giorni. Nessuna carta.</p>
+    <div class="plans num">
+      <div class="plan"><h3>Gratuito</h3><div class="price">0&nbsp;$</div><p>Esporta qualsiasi periodo, per sempre. In più, 1 cliente con la sua tariffa e il totale del mese, aggiornato quando fai clic.</p><a class="btn quiet" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=content&amp;utm_campaign=it-home">Installa gratis</a></div>
+      <div class="plan"><h3>Mensile</h3><div class="price">6,90&nbsp;$<small> / mese</small></div><ul><li>Tutti i tuoi clienti e le tue tariffe</li><li>Pilota automatico e chiusura mensile</li><li>Riepiloghi e dashboard</li></ul><a class="btn quiet" href="https://pierrechevallier.gumroad.com/l/calendar-timesheet-pro?recurrence=monthly">Scegli Mensile</a></div>
+      <div class="plan pick"><span class="tag">Il più conveniente</span><h3>Annuale</h3><div class="price">49&nbsp;$<small> / anno</small></div><ul><li>Tutte le funzioni Pro</li><li>Circa 4,08&nbsp;$ al mese</li><li>Rimborso entro 30 giorni</li></ul><a class="btn primary" href="https://pierrechevallier.gumroad.com/l/calendar-timesheet-pro?recurrence=yearly">Scegli Annuale</a></div>
+      <div class="plan"><h3>A vita</h3><div class="price">79&nbsp;$<small> una volta sola</small></div><ul><li>Paghi una volta, tieni Pro</li><li>Accesso anticipato, prime 100 licenze</li><li>Poi 129&nbsp;$</li></ul><a class="btn quiet" href="https://pierrechevallier.gumroad.com/l/calendar-timesheet-lifetime">Scegli A vita</a></div>
+    </div>
+    <p class="meta">Pagamento sicuro tramite Gumroad (pagina in inglese, prezzi in dollari statunitensi).</p>
+    <p class="fine2">Prezzi in dollari statunitensi; al pagamento possono essere aggiunte imposte sulle vendite o IVA. Rimborso entro 30 giorni, senza domande. Pagamenti, fatture e rimborsi sono gestiti da Gumroad.</p>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="wrap faq">
+    <h2>Domande</h2>
+    <div>
+      <details open><summary>Dove vanno i miei dati?</summary><p>Nel tuo foglio di lavoro di Fogli Google, nel tuo Account Google. L’unica cosa che ne esce è la tua chiave di licenza, inviata a Gumroad per verificarla. Nessuna analisi statistica, nessun tracciamento. I dettagli sono nell’<a href="/it/privacy/">informativa sulla privacy</a>.</p></details>
+      <details><summary>Calendar Timesheet modifica il mio calendario?</summary><p>No. Si limita a leggerlo.</p></details>
+      <details><summary>Cosa succede alla fine della prova?</summary><p>Non viene eliminato nulla. I tuoi riepiloghi restano nel foglio, l’esportazione continua a funzionare e mantieni 1 cliente con la sua tariffa, aggiornato quando fai clic. Pilota automatico, riepiloghi di fine mese e gli altri clienti richiedono una licenza.</p></details>
+      <details><summary>Google lo ha esaminato?</summary><p>Sì. A ottobre 2026 Google ha verificato l’accesso di Calendar Timesheet al tuo calendario e lo ha pubblicato su Google Workspace Marketplace. Lo installi da lì in un minuto e si aggiorna da solo. La <a href="/it/get-the-sheet/">pagina di installazione</a> mostra ogni passaggio.</p></details>
+      <details><summary>Posso annullare?</summary><p>Sì, in qualsiasi momento dalla tua ricevuta Gumroad. Pro continua a funzionare fino alla fine del periodo pagato. Vedi <a href="/it/support/#subscription">come gestire il tuo abbonamento</a>.</p></details>
+      <details><summary>Calendar Timesheet funziona con gli account Google Workspace?</summary><p>Sì, con gli account Google personali e con gli account Google Workspace, purché la tua organizzazione consenta componenti aggiuntivi e script.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="guides">
+  <div class="wrap">
+    <h2>Guide per fatturare da Google Calendar</h2>
+    <p class="intro">Prima i metodi gratuiti, con le formule e gli errori da evitare. Per un totale rapido, trascina l’esportazione del tuo calendario nel <a href="/it/google-calendar-hours-calculator/">calcolatore di ore di Google Calendar</a>, gratuito; per arrotondare e calcolare il prezzo delle ore, usa il <a href="/it/billable-hours-calculator/">calcolatore di ore fatturabili</a>; per un foglio di calcolo con una riga per evento, il <a href="/it/google-calendar-to-excel/">convertitore da Google Calendar a Excel e CSV</a>. Le altre guide sono solo in inglese: <a href="/guides/" hreflang="en">tutte le guide (in inglese)</a>.</p>
+    <div class="details">
+      <div><h3><a href="/it/guides/export-google-calendar-to-google-sheets/">Esportare Google Calendar in Fogli Google</a></h3><p>Esportazione .ics, Apps Script e sincronizzazione oraria, a confronto.</p></div>
+      <div><h3><a href="/it/guides/export-google-calendar-to-excel/">Esportare Google Calendar in Excel o CSV</a></h3><p>Durate che si sommano, poi un file .xlsx o .csv.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final"><div class="wrap"><div class="box">
+  <h2>Parti da questo mese</h2>
+  <p>L’installazione richiede un minuto. La prova dura fino al tuo primo riepilogo di fine mese: vedi chiudersi un mese intero prima di pagare qualsiasi cosa.</p>
+  <a class="btn primary" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=content&amp;utm_campaign=it-home">Installa gratis</a>
+  <div class="rb" aria-hidden="true"><i style="width:40%;background:var(--c1)"></i><i style="width:35%;background:var(--c2)"></i><i style="width:25%;background:var(--c3)"></i></div>
+</div></div></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/it/"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a>
+      <p>Realizzato in Francia da Pierre Chevallier, entrepreneur individuel. Non affiliato a Google né approvato da Google. Google Calendar™ e Fogli Google™ sono marchi di Google LLC. Google Workspace Marketplace e il logo di Google Workspace Marketplace sono marchi di Google LLC.</p>
+    </div>
+    <nav aria-label="Piè di pagina"><a href="/it/guides/">Guide</a><a href="/it/support/">Assistenza</a><a href="/it/privacy/">Privacy</a><a href="/it/terms/">Condizioni</a><a href="/it/google-calendar-hours-calculator/">Calcolatore di ore</a><a href="/it/billable-hours-calculator/">Ore in decimali</a><a href="/it/google-calendar-to-excel/">Esportazione in Excel</a></nav><nav class="langs" aria-label="Lingua"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a></nav>
+  </div>
+</footer>
+</body>
+</html>

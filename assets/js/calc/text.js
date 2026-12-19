@@ -1,4 +1,4 @@
-// text.js — textes de la calculatrice d'heures du site dans les 7 langues (seo/ESSAI-B.md). Vocabulaire de Google relevé
+// text.js — textes de la calculatrice d'heures du site dans les 9 langues (seo/ESSAI-B.md). Vocabulaire de Google relevé
 // dans langues/glossaire.md (événement, agenda, Termin, afspraak, 予定…) et registre de chaque langue (Sie, vous, tú, você,
 // です/ます, je). Une phrase à deux formes = [singulier, pluriel] ; {n}, {name}… sont remplis par say().
 var AH = (typeof AH !== 'undefined') ? AH : {};
@@ -151,6 +151,50 @@ AH.calcText = (function () {
         '{n} terugkerende afspraken gebruiken een regel die de calculator niet kan uitwerken; alleen de eerste datum telt mee: {titles}.'],
       warnLong: ['{n} terugkerende afspraak gaat te ver terug om volledig te worden uitgewerkt; het totaal kan te laag zijn: {titles}.',
         '{n} terugkerende afspraken gaan te ver terug om volledig te worden uitgewerkt; het totaal kan te laag zijn: {titles}.']
+    },
+    it: {
+      msg: {
+        'not-zip': 'Impossibile aprire questo .zip. Decomprimilo e trascina qui i file .ics.',
+        'no-inflate': 'Il tuo browser non può aprire i file .zip. Decomprimi prima l’esportazione, poi trascina qui i file .ics.',
+        'zip-method': 'Questo .zip usa una compressione che il calcolatore non riesce a leggere. Decomprimilo prima, poi trascina qui i file .ics.',
+        'no-ics': 'Nessun file di calendario (.ics) tra quelli che hai trascinato.',
+        date: 'Scegli una data di inizio e una data di fine valide.', order: 'La data di fine è precedente alla data di inizio.', tooLong: 'Scegli un periodo di 366 giorni al massimo.'
+      },
+      reading: 'Lettura del tuo calendario…', placeholder: 'I tuoi totali compaiono qui appena viene letto un file.',
+      invalidPeriod: 'Scegli un periodo valido per vedere i tuoi totali.', notCalendar: '{name}: non è un file di calendario',
+      inPeriod: ['{n} evento nel periodo', '{n} eventi nel periodo'], heading: 'Dal {from} al {to} · orari nel fuso {zone}',
+      summary: ['{hours} ore in {n} evento', '{hours} ore in {n} eventi'], leftOut: 'non conteggiati: {list}',
+      left: { allDay: ['{n} (giorno intero)', '{n} (giorno intero)'], declined: ['{n} (rifiutato)', '{n} (rifiutati)'], free: ['{n} (mostrato come disponibile)', '{n} (mostrati come disponibile)'], duplicate: ['{n} (doppione)', '{n} (doppioni)'] },
+      byKeyword: 'Per parola chiave', byCalendar: 'Per calendario', byWeek: 'Per settimana',
+      colKeyword: 'Parola chiave', colCalendar: 'Calendario', colWeek: 'Settimana dal', colHours: 'Ore', colEvents: 'Eventi',
+      partWeek: '(parte della settimana)', noKeyword: 'Senza parola chiave', noTitle: '(senza titolo)',
+      warnRule: ['{n} evento ricorrente usa una regola che il calcolatore non sa espandere; viene contata solo la prima data: {titles}.',
+        '{n} eventi ricorrenti usano una regola che il calcolatore non sa espandere; viene contata solo la prima data: {titles}.'],
+      warnLong: ['{n} evento ricorrente parte da troppo tempo per essere espanso per intero; il totale potrebbe essere inferiore al reale: {titles}.',
+        '{n} eventi ricorrenti partono da troppo tempo per essere espansi per intero; il totale potrebbe essere inferiore al reale: {titles}.']
+    },
+    // Polonais : « one » (le nombre 1) seul prend l'index 0 ; 2-4, 5 et plus et les non-entiers prennent l'index 1.
+    // Les deux formes sont donc identiques, écrites sans accord (« Wydarzenia: {n} »).
+    pl: {
+      msg: {
+        'not-zip': 'Nie udało się otworzyć tego pliku .zip. Rozpakuj go i upuść tutaj pliki .ics.',
+        'no-inflate': 'Twoja przeglądarka nie potrafi otwierać plików .zip. Najpierw rozpakuj eksport, a potem upuść tutaj pliki .ics.',
+        'zip-method': 'Ten plik .zip używa kompresji, której kalkulator nie potrafi odczytać. Najpierw go rozpakuj, a potem upuść tutaj pliki .ics.',
+        'no-ics': 'Wśród upuszczonych plików nie znaleziono pliku kalendarza (.ics).',
+        date: 'Wybierz prawidłową datę początkową i końcową.', order: 'Data końcowa jest wcześniejsza niż data początkowa.', tooLong: 'Wybierz okres nie dłuższy niż 366 dni.'
+      },
+      reading: 'Wczytywanie Twojego kalendarza…', placeholder: 'Twoje sumy pojawią się tutaj, gdy tylko plik zostanie wczytany.',
+      invalidPeriod: 'Wybierz prawidłowy okres, aby zobaczyć swoje sumy.', notCalendar: '{name}: to nie jest plik kalendarza',
+      inPeriod: ['Wydarzenia w okresie: {n}', 'Wydarzenia w okresie: {n}'], heading: 'Od {from} do {to} · godziny w strefie: {zone}',
+      summary: ['{hours} h (wydarzenia: {n})', '{hours} h (wydarzenia: {n})'], leftOut: 'nie wliczono: {list}',
+      left: { allDay: ['całodniowe: {n}', 'całodniowe: {n}'], declined: ['odrzucone: {n}', 'odrzucone: {n}'], free: ['pokazane jako dostępne: {n}', 'pokazane jako dostępne: {n}'], duplicate: ['duplikaty: {n}', 'duplikaty: {n}'] },
+      byKeyword: 'Według słowa kluczowego', byCalendar: 'Według kalendarza', byWeek: 'Według tygodnia',
+      colKeyword: 'Słowo kluczowe', colCalendar: 'Kalendarz', colWeek: 'Tydzień od', colHours: 'Godziny', colEvents: 'Wydarzenia',
+      partWeek: '(część tygodnia)', noKeyword: 'Bez słowa kluczowego', noTitle: '(bez tytułu)',
+      warnRule: ['Wydarzenia cykliczne z regułą, której kalkulator nie potrafi rozwinąć: {n}. Liczona jest tylko pierwsza data: {titles}.',
+        'Wydarzenia cykliczne z regułą, której kalkulator nie potrafi rozwinąć: {n}. Liczona jest tylko pierwsza data: {titles}.'],
+      warnLong: ['Wydarzenia cykliczne zaczynające się zbyt dawno, by rozwinąć je w całości: {n}. Suma może być niższa od rzeczywistej: {titles}.',
+        'Wydarzenia cykliczne zaczynające się zbyt dawno, by rozwinąć je w całości: {n}. Suma może być niższa od rzeczywistej: {titles}.']
     }
   };
   // Calculatrice d'heures facturables (billable.js, 2026-10-17) : mêmes langues, mêmes règles d'emplacements.
@@ -182,6 +226,14 @@ AH.calcText = (function () {
     colBilled: 'Gefactureerd', colAmount: 'Bedrag', total: 'Totaal', invalid: ['{n} regel kon niet worden gelezen: {list}.', '{n} regels konden niet worden gelezen: {list}.'],
     sub: '{hours} uur gefactureerd voor {real} werk', subAmount: '{hours} uur gefactureerd voor {real} werk · bedrag {amount}',
     once: 'Als je alleen het totaal afrondt: {billed} ({hours} uur).', onceAmount: 'Als je alleen het totaal afrondt: {billed} ({hours} uur), {amount}.' };
+  TEXT.it.bill = { placeholder: 'Scrivi una durata per riga per vedere il risultato.', colEntry: 'Voce', colTime: 'Durata', colDecimal: 'Ore decimali',
+    colBilled: 'Fatturato', colAmount: 'Importo', total: 'Totale', invalid: ['{n} riga non leggibile: {list}.', '{n} righe non leggibili: {list}.'],
+    sub: '{hours} ore fatturate per {real} di lavoro', subAmount: '{hours} ore fatturate per {real} di lavoro · importo {amount}',
+    once: 'Arrotondando solo il totale: {billed} ({hours} ore).', onceAmount: 'Arrotondando solo il totale: {billed} ({hours} ore), {amount}.' };
+  TEXT.pl.bill = { placeholder: 'Wpisz jeden czas w wierszu, aby zobaczyć wynik.', colEntry: 'Wpis', colTime: 'Czas', colDecimal: 'Godziny dziesiętne',
+    colBilled: 'Rozliczone', colAmount: 'Kwota', total: 'Razem', invalid: ['Nie udało się odczytać wierszy: {n} ({list}).', 'Nie udało się odczytać wierszy: {n} ({list}).'],
+    sub: 'Rozliczono {hours} h przy czasie pracy {real}', subAmount: 'Rozliczono {hours} h przy czasie pracy {real} · kwota {amount}',
+    once: 'Przy zaokrągleniu samej sumy: {billed} ({hours} h).', onceAmount: 'Przy zaokrągleniu samej sumy: {billed} ({hours} h), {amount}.' };
   // Convertisseur Excel et CSV (2026-10-19) : en-têtes repris de la feuille du module (src/core/i18n.js : col.date, col.start,
   // col.end, export.calendar, st.total, st.partial) ; lieu et description avec les mots de Google Agenda dans chaque langue.
   TEXT.en.conv = { invalidPeriod: 'Choose a valid period to see your events.', msg: { 'zip-method': 'This .zip uses a compression the converter cannot read. Unzip it first, then drop the .ics files.' },
@@ -247,6 +299,24 @@ AH.calcText = (function () {
       '{n} terugkerende afspraken gebruiken een regel die de converter niet kan uitwerken; alleen de eerste datum staat erin: {titles}.'],
     warnLong: ['{n} terugkerende afspraak gaat te ver terug om volledig te worden uitgewerkt; sommige datums kunnen ontbreken: {titles}.',
       '{n} terugkerende afspraken gaan te ver terug om volledig te worden uitgewerkt; sommige datums kunnen ontbreken: {titles}.'] };
+  TEXT.it.conv = { invalidPeriod: 'Scegli un periodo valido per vedere i tuoi eventi.', msg: { 'zip-method': 'Questo .zip usa una compressione che il convertitore non riesce a leggere. Decomprimilo prima, poi trascina qui i file .ics.' },
+    placeholder: 'I tuoi eventi compaiono qui appena viene letto un file.', summary: ['{n} evento · {hours} ore', '{n} eventi · {hours} ore'],
+    preview: 'Anteprima delle prime {shown} righe. Il file scaricato le contiene tutte ({n}).', none: 'Nessun evento in questo periodo.',
+    heads: { date: 'Data', start: 'Inizio', end: 'Fine', duration: 'Durata', hours: 'Ore', title: 'Titolo', calendar: 'Calendario', location: 'Luogo', description: 'Descrizione' },
+    sheet: 'Eventi', total: 'Totale', part: '(parziale)',
+    warnRule: ['{n} evento ricorrente usa una regola che il convertitore non sa espandere; nel file compare solo la prima data: {titles}.',
+      '{n} eventi ricorrenti usano una regola che il convertitore non sa espandere; nel file compare solo la prima data di ciascuno: {titles}.'],
+    warnLong: ['{n} evento ricorrente parte da troppo tempo per essere espanso per intero; alcune date potrebbero mancare: {titles}.',
+      '{n} eventi ricorrenti partono da troppo tempo per essere espansi per intero; alcune date potrebbero mancare: {titles}.'] };
+  TEXT.pl.conv = { invalidPeriod: 'Wybierz prawidłowy okres, aby zobaczyć swoje wydarzenia.', msg: { 'zip-method': 'Ten plik .zip używa kompresji, której konwerter nie potrafi odczytać. Najpierw go rozpakuj, a potem upuść tutaj pliki .ics.' },
+    placeholder: 'Twoje wydarzenia pojawią się tutaj, gdy tylko plik zostanie wczytany.', summary: ['Wydarzenia: {n} · {hours} h', 'Wydarzenia: {n} · {hours} h'],
+    preview: 'Podgląd pierwszych wierszy: {shown} z {n}. Pobrany plik zawiera wszystkie wiersze.', none: 'Brak wydarzeń w tym okresie.',
+    heads: { date: 'Data', start: 'Początek', end: 'Koniec', duration: 'Czas trwania', hours: 'Godziny', title: 'Tytuł', calendar: 'Kalendarz', location: 'Lokalizacja', description: 'Opis' },
+    sheet: 'Wydarzenia', total: 'Razem', part: '(częściowo)',
+    warnRule: ['Wydarzenia cykliczne z regułą, której konwerter nie potrafi rozwinąć: {n}. W pliku jest tylko pierwsza data: {titles}.',
+      'Wydarzenia cykliczne z regułą, której konwerter nie potrafi rozwinąć: {n}. W pliku jest tylko pierwsza data: {titles}.'],
+    warnLong: ['Wydarzenia cykliczne zaczynające się zbyt dawno, by rozwinąć je w całości: {n}. Może brakować niektórych dat: {titles}.',
+      'Wydarzenia cykliczne zaczynające się zbyt dawno, by rozwinąć je w całości: {n}. Może brakować niektórych dat: {titles}.'] };
   // Code de langue de la page (« de-AT » → « de ») ; l'anglais par défaut.
   function lang(code) { var c = String(code || ''); if (TEXT[c]) return c; var b = c.split('-')[0]; return TEXT[b] ? b : 'en'; }
   // Pluriel selon CLDR (Intl.PluralRules) : « one » → première forme (0 et 1 en français et en portugais du Brésil, 1 ailleurs) ;

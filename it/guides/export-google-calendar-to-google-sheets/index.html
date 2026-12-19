@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esportare Google Calendar in Fogli Google in automatico</title>
+<meta name="description" content="Esportare Google Calendar in Fogli Google per il tuo foglio ore: esportazione .ics, Apps Script e sincronizzazione oraria automatica, a confronto.">
+<link rel="canonical" href="https://calendartimesheet.com/it/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="en" href="https://calendartimesheet.com/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="de" href="https://calendartimesheet.com/de/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="fr" href="https://calendartimesheet.com/fr/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="es" href="https://calendartimesheet.com/es/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="pt-BR" href="https://calendartimesheet.com/pt-br/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="ja" href="https://calendartimesheet.com/ja/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="nl" href="https://calendartimesheet.com/nl/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="it" href="https://calendartimesheet.com/it/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="pl" href="https://calendartimesheet.com/pl/guides/export-google-calendar-to-google-sheets/">
+<link rel="alternate" hreflang="x-default" href="https://calendartimesheet.com/guides/export-google-calendar-to-google-sheets/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Calendar Timesheet">
+<meta property="og:title" content="Esportare Google Calendar in Fogli Google in automatico">
+<meta property="og:description" content="Esportare Google Calendar in Fogli Google per il tuo foglio ore: esportazione .ics, Apps Script e sincronizzazione oraria automatica, a confronto.">
+<meta property="og:url" content="https://calendartimesheet.com/it/guides/export-google-calendar-to-google-sheets/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://calendartimesheet.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Calendar Timesheet","item":"https://calendartimesheet.com/it/"},{"@type":"ListItem","position":2,"name":"Esportare Google Calendar in Fogli Google in automatico","item":"https://calendartimesheet.com/it/guides/export-google-calendar-to-google-sheets/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Esportare Google Calendar in Fogli Google in automatico","description":"Esportare Google Calendar in Fogli Google per il tuo foglio ore: esportazione .ics, Apps Script e sincronizzazione oraria automatica, a confronto.","inLanguage":"it","image":"https://calendartimesheet.com/assets/og.png","datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Person","name":"Pierre Chevallier","url":"https://calendartimesheet.com/about/"},"publisher":{"@type":"Organization","name":"Calendar Timesheet","logo":{"@type":"ImageObject","url":"https://calendartimesheet.com/assets/apple-touch-icon.png"}},"mainEntityOfPage":"https://calendartimesheet.com/it/guides/export-google-calendar-to-google-sheets/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap"><a class="brand" href="/it/" aria-label="Calendar Timesheet, home"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><nav class="nav" aria-label="Principale"><a href="/it/#how">Come funziona</a><a href="/it/#features">Funzionalità</a><a href="/it/#pricing">Prezzi</a><a href="/it/guides/">Guide</a><details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg><span class="lang-long">Italiano</span><span class="lang-short">IT</span></summary><ul><li><a href="/guides/export-google-calendar-to-google-sheets/" hreflang="en" lang="en">English</a></li><li><a href="/de/guides/export-google-calendar-to-google-sheets/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/guides/export-google-calendar-to-google-sheets/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/guides/export-google-calendar-to-google-sheets/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/guides/export-google-calendar-to-google-sheets/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/guides/export-google-calendar-to-google-sheets/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/guides/export-google-calendar-to-google-sheets/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/it/guides/export-google-calendar-to-google-sheets/" hreflang="it" lang="it" aria-current="page">Italiano</a></li><li><a href="/pl/guides/export-google-calendar-to-google-sheets/" hreflang="pl" lang="pl">Polski</a></li></ul></details><a class="btn primary sm" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=header&amp;utm_campaign=it-guides-export-google-calendar-to-google-sheets">Installa gratis</a></nav></div></header>
+<main id="main" class="page"><div class="wrap">
+<h1>Esportare Google Calendar in Fogli Google in automatico</h1>
+<p class="meta">Aggiornato il 19 dicembre 2026. Circa 6 minuti di lettura.</p>
+
+<p>Google Calendar non ha un pulsante «esporta in Fogli». Offre l’esportazione dei tuoi calendari come file <code>.ics</code>, il formato standard dei calendari, pensato per spostare gli eventi in un’altra app di calendario. Per portare gli eventi in un foglio di calcolo, e tenerli lì aggiornati, serve uno degli approcci qui sotto. Se ti serve solo un totale di ore, il <a href="/it/google-calendar-hours-calculator/">calcolatore di ore di Google Calendar</a>, gratuito, legge direttamente l’esportazione di Google, senza alcun foglio di calcolo.</p>
+
+<h2>Opzione 1: l’esportazione integrata di Google Calendar</h2>
+<p>In Google Calendar, apri <b>Impostazioni</b>, poi <b>Importa/Esporta</b>, poi <b>Esporta</b>. Scarichi uno zip con un file <code>.ics</code> per ogni calendario (la <a href="https://support.google.com/calendar/answer/37111?hl=it">pagina di aiuto</a> di Google lo descrive).</p>
+<ul>
+  <li><b>Punti a favore</b>: completa, ufficiale, funziona con qualsiasi account.</li>
+  <li><b>Punti deboli</b>: Fogli Google non sa aprire i file <code>.ics</code>, quindi serve un convertitore. Molti scrivono una riga per serie di eventi, con la regola di ripetizione al posto delle date effettive; il <a href="/it/google-calendar-to-excel/">convertitore da Google Calendar a Excel e CSV</a>, gratuito, di questo sito scrive una riga per occorrenza, e il suo file <code>.xlsx</code> si importa in Fogli Google (File, Importa). Resta comunque un’istantanea: la settimana dopo, si ricomincia.</li>
+</ul>
+<p>Se il file deve finire in Excel o come CSV, vedi <a href="/it/guides/export-google-calendar-to-excel/">come esportare Google Calendar in Excel o CSV, con le durate</a>.</p>
+
+<h2>Opzione 2: uno script con un timer</h2>
+<p>Apps Script, integrato in Fogli Google, può leggere il tuo calendario e scrivere righe, e un trigger basato sul tempo può eseguirlo ogni ora. Parti dal breve script della <a href="/guides/google-calendar-timesheet/" hreflang="en">guida per trasformare Google Calendar in un foglio ore</a> (in inglese), poi, nell’editor di Apps Script, apri <b>Attivatori</b>, fai clic su <b>Aggiungi attivatore</b>, scegli la tua funzione, una sorgente di eventi basata sul tempo e un intervallo di un’ora.</p>
+<ul>
+  <li><b>Punti a favore</b>: gratuito, esattamente ciò che vuoi, resta nel tuo account.</li>
+  <li><b>Punti deboli</b>: lo mantieni tu. Rieseguirlo riscrive il foglio, quindi le note che aggiungi accanto alle righe si ritrovano sfasate. Leggere più calendari, ignorare gli inviti rifiutati, dividere le riunioni a cavallo della mezzanotte ed evitare i duplicati: tutto questo lo devi scrivere tu.</li>
+</ul>
+
+<h2>Opzione 3: un’applet IFTTT</h2>
+<p>IFTTT collega due servizi senza codice. La sua applet <a href="https://ifttt.com/applets/AvwRrWna-add-new-google-calendar-events-to-google-sheets">«Add new Google Calendar events to Google Sheets»</a> si attiva ogni volta che un nuovo evento viene aggiunto al tuo calendario e aggiunge una riga in fondo al primo foglio di un foglio di lavoro che scegli. La pagina dell’applet indica due limiti: con il piano gratuito di IFTTT il calendario viene controllato ogni ora (ogni 5 minuti con i piani a pagamento), e dopo 2000 righe viene creato un nuovo foglio di lavoro.</p>
+<ul>
+  <li><b>Punti a favore</b>: gratuita, senza codice, funziona da sola una volta collegata.</li>
+  <li><b>Punti deboli</b>: reagisce solo ai nuovi eventi. Gli eventi già esistenti non vengono copiati, e l’azione si limita ad aggiungere righe, quindi un appuntamento che sposti o annulli più tardi conserva la riga scritta alla sua creazione. Le durate e i totali per cliente sono da aggiungere tu con delle formule. Connettori come Zapier o Make funzionano allo stesso modo; verifica cosa includono i loro piani gratuiti.</li>
+</ul>
+
+<h2>Opzione 4: un componente aggiuntivo per Fogli Google</h2>
+<p>I componenti aggiuntivi si installano in Fogli Google con due clic e fanno la lettura al posto tuo. Si dividono in due famiglie:</p>
+<ul>
+  <li><b>Gli esportatori semplici</b> copiano gli eventi in un foglio, spesso con una pianificazione. Vanno bene per chi vuole i dati e costruirà i propri report.</li>
+  <li><b>I componenti aggiuntivi per fogli ore</b> vanno oltre: trasformano gli eventi in ore per cliente o per progetto, con i totali. <a href="/it/">Calendar Timesheet</a> è uno di questi, ed è il nostro.</li>
+</ul>
+<p>Prima di installare un componente aggiuntivo, guarda cosa ti chiede di consentire Google. Uno strumento che si limita a leggere deve chiedere di <i>visualizzare</i> i tuoi calendari, non di modificarli, e di accedere solo al foglio di lavoro in cui lo usi.</p>
+
+<h2>A confronto</h2>
+<table>
+  <thead><tr><th scope="col"></th><th scope="col">Esportazione .ics</th><th scope="col">Script con timer</th><th scope="col">Calendar Timesheet</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Si apre in Fogli</th><td>No, serve un convertitore</td><td>Sì</td><td>Sì</td></tr>
+    <tr><th scope="row">Resta aggiornato</th><td>No</td><td>Sì, ogni ora</td><td>Sì, ogni ora</td></tr>
+    <tr><th scope="row">Più calendari</th><td>Un file ciascuno</td><td>Se lo programmi tu</td><td>Sì</td></tr>
+    <tr><th scope="row">Occorrenze effettive degli eventi ricorrenti</th><td>No, regole della serie</td><td>Sì</td><td>Sì</td></tr>
+    <tr><th scope="row">Conserva le tue note accanto alle righe</th><td>No</td><td>Non di default</td><td>Sì</td></tr>
+    <tr><th scope="row">Totali per cliente, importi</th><td>No</td><td>Se lo programmi tu</td><td>Sì (Pro)</td></tr>
+    <tr><th scope="row">Costo</th><td>Gratuito</td><td>Gratuito, più il tuo tempo</td><td>Esportazione gratuita; Pro da 49&nbsp;$ all’anno</td></tr>
+  </tbody>
+</table>
+
+<h2>L’esportazione gratuita di Calendar Timesheet</h2>
+<p>L’esportazione di Calendar Timesheet è gratuita, senza limiti di tempo: scegli un periodo qualsiasi fino a un anno e i calendari da leggere, e scrive una riga per evento (data, inizio, fine, durata, titolo, calendario, colore) in un foglio <b>Esportazione</b>, con i totali per colore e per calendario. Non modifica mai il tuo calendario e non invia nulla fuori dal tuo Account Google.</p>
+
+<div class="cta-end">
+  <p><a class="btn primary" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=content&amp;utm_campaign=it-guides-export-google-calendar-to-google-sheets">Installa gratis</a></p>
+</div>
+
+<section class="related" aria-labelledby="related-title"><h2 id="related-title">Altre guide</h2><ul class="guide-list"><li><a href="/it/guides/export-google-calendar-to-excel/">Esportare Google Calendar in Excel o CSV, con le durate</a><p>Google Calendar non esporta in Excel o CSV. Passa da Fogli Google, aggiungi durate che si sommano e scarica il tuo foglio ore in .xlsx o .csv.</p></li></ul></section>
+</div></main>
+<footer class="foot"><div class="wrap"><div><a class="brand" href="/it/"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><p>Realizzato in Francia da Pierre Chevallier, entrepreneur individuel. Non affiliato a Google né approvato da Google. Google Calendar™ e Fogli Google™ sono marchi di Google LLC. Google Workspace Marketplace e il logo di Google Workspace Marketplace sono marchi di Google LLC.</p></div><nav aria-label="Piè di pagina"><a href="/it/guides/">Guide</a><a href="/it/support/">Assistenza</a><a href="/it/privacy/">Privacy</a><a href="/it/terms/">Condizioni</a><a href="/it/google-calendar-hours-calculator/">Calcolatore di ore</a><a href="/it/billable-hours-calculator/">Ore in decimali</a><a href="/it/google-calendar-to-excel/">Esportazione in Excel</a></nav><nav class="langs" aria-label="Lingua"><a href="/guides/export-google-calendar-to-google-sheets/" hreflang="en" lang="en">English</a><a href="/de/guides/export-google-calendar-to-google-sheets/" hreflang="de" lang="de">Deutsch</a><a href="/fr/guides/export-google-calendar-to-google-sheets/" hreflang="fr" lang="fr">Français</a><a href="/es/guides/export-google-calendar-to-google-sheets/" hreflang="es" lang="es">Español</a><a href="/pt-br/guides/export-google-calendar-to-google-sheets/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/guides/export-google-calendar-to-google-sheets/" hreflang="ja" lang="ja">日本語</a><a href="/nl/guides/export-google-calendar-to-google-sheets/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/guides/export-google-calendar-to-google-sheets/" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/pl/guides/export-google-calendar-to-google-sheets/" hreflang="pl" lang="pl">Polski</a></nav></div></footer>
+</body>
+</html>

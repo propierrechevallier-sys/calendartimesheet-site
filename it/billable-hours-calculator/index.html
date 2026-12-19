@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ore in decimali e arrotondamento a 6 e 15 minuti</title>
+<meta name="description" content="Converti ore e minuti in ore decimali, arrotonda ogni voce per eccesso a 6 o 15 minuti, aggiungi un minimo e una tariffa. Gratuito, con tabella di conversione.">
+<link rel="canonical" href="https://calendartimesheet.com/it/billable-hours-calculator/">
+<link rel="alternate" hreflang="en" href="https://calendartimesheet.com/billable-hours-calculator/">
+<link rel="alternate" hreflang="de" href="https://calendartimesheet.com/de/billable-hours-calculator/">
+<link rel="alternate" hreflang="fr" href="https://calendartimesheet.com/fr/billable-hours-calculator/">
+<link rel="alternate" hreflang="es" href="https://calendartimesheet.com/es/billable-hours-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://calendartimesheet.com/pt-br/billable-hours-calculator/">
+<link rel="alternate" hreflang="ja" href="https://calendartimesheet.com/ja/billable-hours-calculator/">
+<link rel="alternate" hreflang="nl" href="https://calendartimesheet.com/nl/billable-hours-calculator/">
+<link rel="alternate" hreflang="it" href="https://calendartimesheet.com/it/billable-hours-calculator/">
+<link rel="alternate" hreflang="pl" href="https://calendartimesheet.com/pl/billable-hours-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://calendartimesheet.com/billable-hours-calculator/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calendar Timesheet">
+<meta property="og:title" content="Ore in decimali e arrotondamento a 6 e 15 minuti">
+<meta property="og:description" content="Converti ore e minuti in ore decimali, arrotonda ogni voce per eccesso a 6 o 15 minuti, aggiungi un minimo e una tariffa. Gratuito, con tabella di conversione.">
+<meta property="og:url" content="https://calendartimesheet.com/it/billable-hours-calculator/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://calendartimesheet.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calcolatore di ore fatturabili","url":"https://calendartimesheet.com/it/billable-hours-calculator/","inLanguage":"it","description":"Converti ore e minuti in ore decimali, arrotonda ogni voce per eccesso a 6 o 15 minuti, aggiungi un minimo e una tariffa. Gratuito, con tabella di conversione.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Calendar Timesheet","url":"https://calendartimesheet.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap"><a class="brand" href="/it/" aria-label="Calendar Timesheet, home"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><nav class="nav" aria-label="Principale"><a href="/it/#how">Come funziona</a><a href="/it/#features">Funzionalità</a><a href="/it/#pricing">Prezzi</a><a href="/it/guides/">Guide</a><details class="lang"><summary aria-label="Lingua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg><span class="lang-long">Italiano</span><span class="lang-short">IT</span></summary><ul><li><a href="/billable-hours-calculator/" hreflang="en" lang="en">English</a></li><li><a href="/de/billable-hours-calculator/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/billable-hours-calculator/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/billable-hours-calculator/" hreflang="es" lang="es">Español</a></li><li><a href="/pt-br/billable-hours-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/billable-hours-calculator/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/nl/billable-hours-calculator/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/it/billable-hours-calculator/" hreflang="it" lang="it" aria-current="page">Italiano</a></li><li><a href="/pl/billable-hours-calculator/" hreflang="pl" lang="pl">Polski</a></li></ul></details><a class="btn primary sm" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=header&amp;utm_campaign=it-billable-hours-calculator">Installa gratis</a></nav></div></header>
+<main id="main" class="page"><div class="wrap">
+<h1>Calcolatore di ore fatturabili</h1>
+<p class="meta">Converti ore e minuti in ore decimali, arrotonda ogni voce per eccesso a 6 o 15 minuti, aggiungi un minimo e una tariffa oraria. Gratuito, nel tuo browser.</p>
+
+<div class="calc" id="bill">
+  <label class="calc-area">Durate, una per riga <span class="hint">1:30, 1h30, 45 min, 1,5 (ore), oppure un intervallo come 9:00-10:35</span>
+    <textarea id="bh-lines" rows="6" spellcheck="false" autocomplete="off">0:37
+0:05
+2:10
+9:00-10:00</textarea></label>
+  <div class="calc-opts">
+    <label>Arrotonda ogni voce per eccesso a <select id="bh-round"><option value="0">Tempo esatto</option><option value="5">5 minuti</option><option value="6" selected>6 minuti (0,1 ore)</option><option value="10">10 minuti</option><option value="15">15 minuti</option><option value="30">30 minuti</option><option value="60">1 ora</option></select></label>
+    <label>Minimo per voce <select id="bh-min"><option value="0" selected>Nessuno</option><option value="15">15 minuti</option><option value="30">30 minuti</option><option value="60">1 ora</option></select></label>
+    <label class="wide">Tariffa oraria, facoltativa <input type="number" id="bh-rate" min="0" step="0.01" inputmode="decimal" placeholder="80"></label>
+  </div>
+  <section class="calc-result" id="bh-result" aria-live="polite">
+    <p class="muted">Scrivi una durata per riga per vedere il risultato.</p>
+  </section>
+  <noscript><p class="calc-error">Il calcolatore ha bisogno di JavaScript. Funziona solo nel tuo browser: non viene inviato nulla. La tabella di conversione qui sotto funziona anche senza.</p></noscript>
+</div>
+
+<div class="cta-end">
+  <p><b>I tuoi appuntamenti sono già in Google Calendar?</b> Il <a href="/it/google-calendar-hours-calculator/">calcolatore di ore di Google Calendar</a>, gratuito, li somma a partire dall’esportazione del tuo calendario, e il componente aggiuntivo gratuito Calendar Timesheet applica queste regole di arrotondamento a ogni evento, ogni mese; Pro aggiunge tariffe e riepiloghi di fine mese.</p>
+  <p><a class="btn primary" href="https://workspace.google.com/marketplace/app/calendar_timesheet_billable_hours_by_cli/812263796177?utm_source=calendartimesheet.com&amp;utm_medium=content&amp;utm_campaign=it-billable-hours-calculator">Installa gratis</a></p>
+</div>
+
+<h2>Come funziona l’arrotondamento</h2>
+<p>Ogni voce viene arrotondata per eccesso al passo successivo, poi si applica il minimo: con un arrotondamento a 15 minuti e un minimo di 30 minuti, una telefonata di 5 minuti viene fatturata 30 minuti e una di 37 minuti 45. Arrotondare ogni voce dà un totale più alto che arrotondare il mese una sola volta; il calcolatore mostra entrambi, così puoi scegliere la regola da scrivere nel tuo preventivo. La <a href="/guides/bill-clients-from-google-calendar/" hreflang="en">guida alla fatturazione ai clienti da Google Calendar</a> (in inglese) spiega quale regola si adatta a quale cliente.</p>
+<p>Le ore decimali sono i minuti divisi per 60: 37 minuti sono 37 ÷ 60 = 0,62 ore. La fatturazione a decimi d’ora, comune tra avvocati e consulenti, arrotonda ogni voce per eccesso ai 6 minuti successivi.</p>
+
+<h2>Da minuti a ore decimali</h2>
+<table class="chart">
+  <thead><tr><th scope="col">Minuti</th><th scope="col">Ore</th><th scope="col">Minuti</th><th scope="col">Ore</th><th scope="col">Minuti</th><th scope="col">Ore</th><th scope="col">Minuti</th><th scope="col">Ore</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>0,02</td><td>16</td><td>0,27</td><td>31</td><td>0,52</td><td>46</td><td>0,77</td></tr>
+    <tr><td>2</td><td>0,03</td><td>17</td><td>0,28</td><td>32</td><td>0,53</td><td>47</td><td>0,78</td></tr>
+    <tr><td>3</td><td>0,05</td><td>18</td><td>0,30</td><td>33</td><td>0,55</td><td>48</td><td>0,80</td></tr>
+    <tr><td>4</td><td>0,07</td><td>19</td><td>0,32</td><td>34</td><td>0,57</td><td>49</td><td>0,82</td></tr>
+    <tr><td>5</td><td>0,08</td><td>20</td><td>0,33</td><td>35</td><td>0,58</td><td>50</td><td>0,83</td></tr>
+    <tr><td>6</td><td>0,10</td><td>21</td><td>0,35</td><td>36</td><td>0,60</td><td>51</td><td>0,85</td></tr>
+    <tr><td>7</td><td>0,12</td><td>22</td><td>0,37</td><td>37</td><td>0,62</td><td>52</td><td>0,87</td></tr>
+    <tr><td>8</td><td>0,13</td><td>23</td><td>0,38</td><td>38</td><td>0,63</td><td>53</td><td>0,88</td></tr>
+    <tr><td>9</td><td>0,15</td><td>24</td><td>0,40</td><td>39</td><td>0,65</td><td>54</td><td>0,90</td></tr>
+    <tr><td>10</td><td>0,17</td><td>25</td><td>0,42</td><td>40</td><td>0,67</td><td>55</td><td>0,92</td></tr>
+    <tr><td>11</td><td>0,18</td><td>26</td><td>0,43</td><td>41</td><td>0,68</td><td>56</td><td>0,93</td></tr>
+    <tr><td>12</td><td>0,20</td><td>27</td><td>0,45</td><td>42</td><td>0,70</td><td>57</td><td>0,95</td></tr>
+    <tr><td>13</td><td>0,22</td><td>28</td><td>0,47</td><td>43</td><td>0,72</td><td>58</td><td>0,97</td></tr>
+    <tr><td>14</td><td>0,23</td><td>29</td><td>0,48</td><td>44</td><td>0,73</td><td>59</td><td>0,98</td></tr>
+    <tr><td>15</td><td>0,25</td><td>30</td><td>0,50</td><td>45</td><td>0,75</td><td>60</td><td>1,00</td></tr>
+  </tbody>
+</table>
+
+<h2>Tabella dei passi da 6 minuti</h2>
+<table class="chart">
+  <thead><tr><th scope="col">Minuti lavorati</th><th scope="col">Fatturato (ore)</th></tr></thead>
+  <tbody>
+    <tr><td>1–6</td><td>0,1</td></tr>
+    <tr><td>7–12</td><td>0,2</td></tr>
+    <tr><td>13–18</td><td>0,3</td></tr>
+    <tr><td>19–24</td><td>0,4</td></tr>
+    <tr><td>25–30</td><td>0,5</td></tr>
+    <tr><td>31–36</td><td>0,6</td></tr>
+    <tr><td>37–42</td><td>0,7</td></tr>
+    <tr><td>43–48</td><td>0,8</td></tr>
+    <tr><td>49–54</td><td>0,9</td></tr>
+    <tr><td>55–60</td><td>1,0</td></tr>
+  </tbody>
+</table>
+
+<h2>Domande</h2>
+<h3>Come converto i minuti in ore decimali?</h3>
+<p>Dividi i minuti per 60. 15 minuti sono 0,25 ore, 20 minuti sono 0,33, 45 minuti sono 0,75. In un foglio di calcolo, una durata memorizzata come orario (1:30) diventa ore decimali con <code>=A2*24</code>.</p>
+<h3>Cosa sono i passi da 6 minuti?</h3>
+<p>Una fatturazione a decimi d’ora: ogni blocco di 6 minuti iniziato conta 0,1 ore. Una telefonata di 7 minuti viene fatturata 0,2 ore, una di 13 minuti 0,3. La <a href="/guides/bill-in-6-minute-increments/" hreflang="en">guida alla fatturazione a passi da 6 minuti da Google Calendar</a> (in inglese) mostra un esempio svolto e la formula di Fogli Google.</p>
+<h3>Devo arrotondare ogni voce o il totale?</h3>
+<p>La maggior parte dei professionisti arrotonda ogni voce e lo scrive nel preventivo o nel contratto. Qualunque sia la tua scelta, applica la stessa regola ogni mese. La tabella dei risultati mostra la differenza per le tue voci.</p>
+<h3>Può prendere le mie ore da Google Calendar?</h3>
+<p>Questo calcolatore lavora su ciò che scrivi. Per sommare le ore già presenti nel tuo calendario, usa il <a href="/it/google-calendar-hours-calculator/">calcolatore di ore di Google Calendar</a>; per averle arrotondate e fatturate ogni mese, <a href="/it/">Calendar Timesheet</a> lo fa in Fogli Google.</p>
+
+
+</div></main>
+<footer class="foot"><div class="wrap"><div><a class="brand" href="/it/"><span class="logo" aria-hidden="true"><span><i></i><i></i><i></i></span></span>Calendar Timesheet</a><p>Realizzato in Francia da Pierre Chevallier, entrepreneur individuel. Non affiliato a Google né approvato da Google. Google Calendar™ e Fogli Google™ sono marchi di Google LLC. Google Workspace Marketplace e il logo di Google Workspace Marketplace sono marchi di Google LLC.</p></div><nav aria-label="Piè di pagina"><a href="/it/guides/">Guide</a><a href="/it/support/">Assistenza</a><a href="/it/privacy/">Privacy</a><a href="/it/terms/">Condizioni</a><a href="/it/google-calendar-hours-calculator/">Calcolatore di ore</a><a href="/it/billable-hours-calculator/">Ore in decimali</a><a href="/it/google-calendar-to-excel/">Esportazione in Excel</a></nav><nav class="langs" aria-label="Lingua"><a href="/billable-hours-calculator/" hreflang="en" lang="en">English</a><a href="/de/billable-hours-calculator/" hreflang="de" lang="de">Deutsch</a><a href="/fr/billable-hours-calculator/" hreflang="fr" lang="fr">Français</a><a href="/es/billable-hours-calculator/" hreflang="es" lang="es">Español</a><a href="/pt-br/billable-hours-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/ja/billable-hours-calculator/" hreflang="ja" lang="ja">日本語</a><a href="/nl/billable-hours-calculator/" hreflang="nl" lang="nl">Nederlands</a><a href="/it/billable-hours-calculator/" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="/pl/billable-hours-calculator/" hreflang="pl" lang="pl">Polski</a></nav></div></footer>
+<script src="/assets/js/core/billing.js" defer></script>
+<script src="/assets/js/calc/billable.js" defer></script>
+<script src="/assets/js/calc/hours.js" defer></script>
+<script src="/assets/js/calc/text.js" defer></script>
+<script src="/assets/js/calc/billui.js" defer></script>
+</body>
+</html>
